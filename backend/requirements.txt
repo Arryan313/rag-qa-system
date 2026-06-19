@@ -1,0 +1,10 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+python-multipart==0.0.12
+sentence-transformers==3.1.1
+numpy>=2.0.0
+PyPDF2==3.0.1
+aiofiles==24.1.0
+pydantic>=2.10.0
+google-generativeai
+python-dotenv
